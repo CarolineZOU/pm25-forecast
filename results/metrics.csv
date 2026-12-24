@@ -1,0 +1,9 @@
+horizon_days,model,RMSE,MAE,cut_vs_persistence,cut_vs_persistence_low,cut_vs_persistence_high,cut_vs_monthly,cut_vs_monthly_low,cut_vs_monthly_high
+1,Persistence,29.944,18.81,,,,0.126,0.073,0.22
+1,Monthly average,34.257,26.182,-0.144,-0.282,-0.078,,,
+1,Gradient boosting,23.853,15.471,0.203,0.1,0.262,0.304,0.245,0.373
+1,Graph network,24.125,15.809,0.194,0.102,0.247,0.296,0.24,0.377
+3,Persistence,44.343,30.858,,,,-0.295,-0.437,-0.152
+3,Monthly average,34.239,26.174,0.228,0.132,0.304,,,
+3,Gradient boosting,30.281,20.957,0.317,0.255,0.381,0.116,0.052,0.207
+3,Graph network,31.161,22.712,0.297,0.232,0.355,0.09,0.029,0.165

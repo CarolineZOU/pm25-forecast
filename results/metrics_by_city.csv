@@ -1,0 +1,25 @@
+horizon_days,model,city,RMSE,MAE
+1,Persistence,Tianjin,34.289,21.184
+1,Persistence,Beijing,26.156,17.549
+1,Persistence,Shijiazhuang,28.812,17.698
+1,Monthly average,Tianjin,34.418,25.722
+1,Monthly average,Beijing,29.892,23.919
+1,Monthly average,Shijiazhuang,37.982,28.904
+1,Gradient boosting,Tianjin,26.738,17.161
+1,Gradient boosting,Beijing,21.051,14.503
+1,Gradient boosting,Shijiazhuang,23.426,14.75
+1,Graph network,Tianjin,25.897,16.403
+1,Graph network,Beijing,21.461,14.411
+1,Graph network,Shijiazhuang,24.794,16.614
+3,Persistence,Tianjin,48.394,33.492
+3,Persistence,Beijing,41.459,29.483
+3,Persistence,Shijiazhuang,42.872,29.6
+3,Monthly average,Tianjin,34.412,25.714
+3,Monthly average,Beijing,29.902,23.929
+3,Monthly average,Shijiazhuang,37.929,28.878
+3,Gradient boosting,Tianjin,32.457,21.628
+3,Gradient boosting,Beijing,27.884,20.188
+3,Gradient boosting,Shijiazhuang,30.328,21.054
+3,Graph network,Tianjin,33.036,23.031
+3,Graph network,Beijing,28.558,21.009
+3,Graph network,Shijiazhuang,31.721,24.095
